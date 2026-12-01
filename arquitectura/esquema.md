@@ -2,7 +2,7 @@
 title: esquema
 description: 
 published: true
-date: 2026-12-01T23:05:00.607Z
+date: 2026-12-01T23:05:38.286Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-01T23:02:46.967Z
